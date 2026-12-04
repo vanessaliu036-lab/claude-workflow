@@ -3,15 +3,15 @@ const ANIM=`
 .f{transform-origin:0 0}
 .mid>*{animation:rise .45s cubic-bezier(.2,1.4,.4,1) both}
 .mid>*:nth-child(2){animation-delay:.15s}.mid>*:nth-child(3){animation-delay:.3s}.mid>*:nth-child(4){animation-delay:.45s}.mid>*:nth-child(5){animation-delay:.6s}
-.ttl,.hd{animation:drop .4s ease-out both}
-.ch{animation:ch .08s both}.f{animation:enter .25s ease-out both}
+.ttl,.hd{animation:drop .4s ease-out both}.mid{animation:fadein .2s both}
+.ch{animation:ch .08s both}
 .cap .hl{display:inline-block;animation:hl .4s 1.2s both}
 .wave i{animation:bar .5s ease-in-out infinite alternate;transform-origin:center}
 .wave i:nth-child(3n){animation-delay:-.2s}.wave i:nth-child(3n+1){animation-delay:-.35s}
 img.real{animation:zoom 2s linear both}
 img[src="qban.png"]{animation:bob 1s ease-in-out infinite alternate,rise .5s both}
 .big,.chip{animation:pulse .6s .4s ease-in-out both}
-@keyframes ch{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@keyframes enter{from{opacity:.2;transform:translateX(60px)}to{opacity:1;transform:none}}@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes ch{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@keyframes enter{from{opacity:.2;transform:translateX(60px)}to{opacity:1;transform:none}}@keyframes fadein{from{opacity:0}to{opacity:1}}@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.9)}to{opacity:1;transform:none}}
 @keyframes drop{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 @keyframes hl{from{transform:scale(1)}50%{transform:scale(1.15)}to{transform:scale(1)}}
