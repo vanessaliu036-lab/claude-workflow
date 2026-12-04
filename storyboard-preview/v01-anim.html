@@ -5,7 +5,7 @@
 body{background:linear-gradient(#fdf6f7,#f3dde3);font-family:GM;color:#5e2a3c;position:relative}
 .a{position:absolute}.card{background:#fffafb;border:1.5px solid #e6c4cf;border-radius:12px}
 .hl{background:#a64d6d;color:#fff;border-radius:4px;padding:0 4px}
-.cap{left:0;right:0;top:470px;text-align:center;font-family:GH;font-size:23px}
+.cap{left:70px;right:45px;top:410px;text-align:center;font-family:GH;font-size:19px;line-height:1.35}
 .hd{top:22px;left:18px;font-family:GH;font-size:25px;display:flex;align-items:center;gap:8px}
 .num{width:28px;height:28px;border-radius:50%;background:#a64d6d;color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center}
 .tool{top:18px;right:16px;padding:5px 10px;font-family:GB;font-size:11px;line-height:1.1}.tool small{display:block;font-size:8px;color:#9b7482}
@@ -99,9 +99,8 @@ else{const p=E(P(t,35.25,35.55));const L=[['寫稿','Claude'],['配音','Gemini 
  ${L.map((l,i)=>`<div style="font-family:GB;font-size:14px;padding:6px 0;border-bottom:1px solid #f3dde3;opacity:${.3+.7*C(P(t,35.6+i*.12,35.8+i*.12))}"><span class=num style="display:inline-flex;width:18px;height:18px;font-size:11px">${i+1}</span> ${l[0]}：<span style="color:#a64d6d">${l[1]}</span></div>`).join('')}
  <div style="background:#a64d6d;color:#fff;border-radius:10px;text-align:center;padding:10px;margin-top:14px;font-family:GH;${pop(t,36.35)}">留言「剪輯」領完整流程</div></div>
  <div class=a style="top:440px;left:0;right:0;text-align:center;font-family:HN;font-size:10px;color:#9b7482">本片非官方製作｜AI 配音與動畫</div>`;}
-// persistent
-h+=`<img src="qban.png" class=a style="right:10px;bottom:52px;width:66px;transform:translateY(${Math.sin(t*3)*2}px)">
-<div class=a style="left:16px;bottom:18px;font-family:HN;font-size:9px;padding:3px 8px;border:1px solid #e6c4cf;border-radius:10px;background:#fffafb">● 我的真實流程</div><div class=a style="right:16px;bottom:20px;font-family:HN;font-size:9px;color:#9b7482">@AI收入研究所</div>`;
-document.getElementById('s').innerHTML=h}
+document.getElementById('s').innerHTML='<div class=a style="inset:0;transform-origin:0 0;transform:translate(12px,60px) scale(.87)">'+h+'</div>'+W(t)}
+function W(t){return `<img src="qban.png" class=a style="left:14px;top:${445+Math.sin(t*3)*2}px;width:60px">
+<div class=a style="left:20px;top:56px;font-family:HN;font-size:9px;padding:2px 8px;border:1px solid #e6c4cf;border-radius:10px;background:#fffafb">● 我的真實流程</div><div class=a style="right:50px;top:58px;font-family:HN;font-size:9px;color:#9b7482">@AI收入研究所</div>`+(window.SAFE?`<div class=a style="left:0;right:0;top:0;height:73px;background:#f004"></div><div class=a style="left:0;right:0;bottom:0;height:140px;background:#f004"></div><div class=a style="right:0;top:320px;bottom:140px;width:47px;background:#f004"></div>`:'')}
 window.render=S;S(0);
 </script></body></html>
